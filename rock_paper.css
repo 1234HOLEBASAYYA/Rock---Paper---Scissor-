@@ -1,0 +1,54 @@
+body{
+    margin: 0%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+h1{
+    font-size: 50px;
+}
+
+.div1 button{
+     font-size: 60px;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: rgb(0, 251, 255);
+    margin-bottom: 20px;
+    padding: 20px;
+    transition:background-color 0.5s ease;
+   
+}
+.div1 button:hover{
+    background-color: rgb(3, 230, 240);
+}
+.div2 button{
+     font-size: 60px;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: rgb(0, 251, 255);
+    margin-bottom: 20px;
+    padding: 20px;
+    transition:background-color 0.5s ease;
+   
+}
+.div2 button:hover{
+    background-color: rgb(3, 230, 240);
+}
+#player1 ,#player2{
+    font-size: 30px;
+    padding: 20px;
+}
+#result{
+    font-size: 40px;
+margin: 20px;
+}
+.green{
+    color: green;
+}
+.red{
+    color: red;
+}
